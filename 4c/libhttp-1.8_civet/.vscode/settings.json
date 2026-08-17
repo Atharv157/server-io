@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "civetweb.h": "c",
+        "functions.h": "c",
+        "functions.c": "cpp"
+    }
+}
